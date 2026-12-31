@@ -145,7 +145,7 @@
 
 ---
 
-### **Sofrego Private Limited** | Frontend Developer Intern
+### **Sofrego Private Limited** | Frontend Developer
 *July 2023 – December 2023 | Location: Pune, Maharashtra*
 > **Core Tech**: React.js, Next.js, Redux Toolkit, HTML5, CSS3, Tailwind CSS, Bootstrap, Material UI, Axios, Vercel, Git
 
